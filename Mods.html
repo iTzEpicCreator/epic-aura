@@ -336,7 +336,7 @@
       <table class="tools">
         <thead><tr><th>Command</th><th>Who</th><th>What it does</th></tr></thead>
         <tbody>
-          <tr><td>!giveaway start 100 5 Prize</td><td><span class="terry">Terry</span></td><td>Opens a giveaway. First number is the ticket price in Epic Aura, second is the most tickets one person can buy, then the prize. A price of <code>0</code> makes it free with one entry each, e.g. <code>!giveaway start 0 1 Apex Coins</code>. Announced on every platform.</td></tr>
+          <tr><td>!giveaway start 100 5 Prize</td><td><span class="terry">Terry</span></td><td>Opens a giveaway. First number is the ticket price in Epic Aura, second is the most tickets one person can buy, then the prize. A price of <code>0</code> makes it free with one entry each, e.g. <code>!giveaway start 0 1 Apex Coins</code>. Announced on every platform. Terry can also add rules before the prize: <code>followers</code> (Twitch followers only), <code>followers 30d</code> (followed for 30+ days), <code>active 5</code> (regulars seen on 5+ stream days in the last 30 days) and a time limit like <code>10m</code>, e.g. <code>!giveaway start 0 1 followers 30d active 5 10m Apex Coins</code>. Timed giveaways post a 1 minute warning and close entries by themselves.</td></tr>
           <tr><td>!giveaway close</td><td><span class="terry">Terry</span></td><td>Stops new entries without drawing yet. Optional, draw does this anyway.</td></tr>
           <tr><td>!giveaway draw</td><td><span class="terry">Terry</span></td><td>Closes entries and picks a random winner. More tickets means better odds. Announces the winner and which platforms they're on.</td></tr>
           <tr><td>!giveaway reroll</td><td><span class="terry">Terry</span></td><td>Picks a new winner, skipping anyone who already won. Used if the winner doesn't turn up.</td></tr>
@@ -351,7 +351,7 @@
       </table>
     </div>
     <div class="note">
-      <p>Giveaways are saved, so entries survive a Streamer.bot restart. Viewers can't link accounts while they hold tickets, so if someone asks why <code>!link</code> won't work, that's why.</p>
+      <p>Subs and VIPs get a free bonus entry in every giveaway, on top of their tickets. Some giveaways have rules: Twitch followers only, followed for a minimum time, or regulars only. The bot tells people exactly why they can't enter (for example "you're on 10 days"), so point them to that message rather than overriding it. If a viewer says it won't let them in on a followers giveaway, they need to follow on Twitch first. YouTube and Kick viewers can join by linking a Twitch account that follows, using <code>!link</code>. Giveaways are saved, so entries survive a Streamer.bot restart. Viewers can't link accounts while they hold tickets, so if someone asks why <code>!link</code> won't work, that's why.</p>
     </div>
   </section>
 
